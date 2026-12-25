@@ -1,0 +1,55 @@
+.about-section {
+  padding: var(--section-space) var(--page-gutter);
+  background: var(--surface-soft);
+  color: var(--ink);
+}
+
+.about-inner {
+  width: min(var(--content-width), 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 64px);
+}
+
+.about-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.72;
+  object-fit: cover;
+  border-radius: var(--card-radius);
+}
+
+.about-copy h2 {
+  margin: 0 0 10px;
+  font-family: var(--font-heading);
+  font-size: clamp(32px, 3.2vw, 42px);
+  line-height: 1.1;
+  font-weight: 600;
+}
+
+.about-copy p {
+  margin: 0 0 9px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.about-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.about-link span { color: var(--brand-blue); transition: transform .2s ease; }
+.about-link:hover span { transform: translateX(3px); }
+
+@media (max-width: 760px) {
+  .about-inner { grid-template-columns: 1fr; gap: 24px; }
+  .about-image { aspect-ratio: 1.55; }
+  .about-copy p { font-size: 15px; }
+  .about-link { font-size: 14px; }
+}

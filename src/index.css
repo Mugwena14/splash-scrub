@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Blinker", sans-serif;
+  --font-sans: "Inter Variable", sans-serif;
+}
+
+:root {
+  font-family: var(--font-sans);
+  color: #202224;
+  background: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --brand-blue: #0053bf;
+  --brand-blue-hover: #003f9f;
+  --ink: #202224;
+  --muted: #5d6062;
+  --surface: #fff;
+  --surface-soft: #f7f8fa;
+  --night: #091114;
+  --content-width: 1100px;
+  --page-gutter: 32px;
+  --section-space: clamp(56px, 6vw, 76px);
+  --card-radius: 6px;
+}
+
+* { box-sizing: border-box; }
+
+html { min-width: 320px; scroll-behavior: smooth; }
+
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+
+a { color: inherit; text-decoration: none; }
+button, a { -webkit-tap-highlight-color: transparent; }
+
+button:focus-visible, a:focus-visible, [tabindex]:focus-visible {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  :root {
+    --page-gutter: 20px;
+    --section-space: 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

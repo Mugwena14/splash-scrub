@@ -1,0 +1,32 @@
+.cta-section {
+  padding: var(--section-space) var(--page-gutter);
+  background: var(--surface-soft);
+  color: var(--ink);
+  text-align: center;
+}
+
+.cta-inner { width: min(var(--content-width), 100%); margin: 0 auto; }
+.cta-inner h2 {
+  margin: 0 0 16px;
+  font-family: var(--font-heading);
+  font-size: clamp(32px, 3.8vw, 46px);
+  line-height: 1.15;
+  font-weight: 600;
+}
+.cta-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+  border-radius: var(--card-radius);
+  background: var(--brand-blue);
+  color: #fff;
+  font-size: 14px;
+  transition: background-color .2s ease;
+}
+.cta-button:hover { background: var(--brand-blue-hover); }
+
+@media (max-width: 600px) {
+  .cta-inner h2 { max-width: 360px; margin: 0 auto 16px; }
+}
